@@ -1,0 +1,1 @@
+Media Mute does not collect or transmit any information at all, beyond making a simple content blocker extension available.  The content blocker is built into the app.  It runs in a sandbox and basically isn't allowed to do anything at all.

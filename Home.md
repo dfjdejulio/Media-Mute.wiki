@@ -1,1 +1,1 @@
-There shouldn't be much need for documentation.  You install the app and run it once, and then you go into Safari and turn on the extension.  That's pretty much all there is to it.
+There shouldn't be much need for documentation.  You install the app and run it once, and then you go into Safari and turn on the extension.  That's pretty much all there is to it, whether you're talking about the macOS version or the iOS version.
